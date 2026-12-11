@@ -1,0 +1,5 @@
+select disk 1
+clean
+create partition primary align=16384
+format fs=exfat quick unit=128K
+assign

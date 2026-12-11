@@ -12,3 +12,13 @@ desktop.ini
 # Dependencies and logs
 node_modules/
 *.log
+
+# Fujifilm firmware files and unpacked images (copyrighted; never commit)
+*.DAT
+*.dat
+fw/
+work/
+.venv/
+sdcard-build/make_card*
+ref/
+__pycache__/
